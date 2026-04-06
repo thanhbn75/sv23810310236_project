@@ -34,12 +34,9 @@ Dự án bài tập xây dựng phân hệ Admin sử dụng Framework Laravel v
 ## 🚀 Hướng dẫn cài đặt
 
 ### 1. Clone Project
-```bash
 git clone https://github.com/thanhbn75/sv23810310236_project.git
 cd sv23810310236_project
-
 ### 2. Cài đặt dependencies
-
 composer install
 npm install && npm run build
 ### 3. Cài đặt môi trường
